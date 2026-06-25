@@ -94,3 +94,4 @@ pyinstaller --noconsole --onefile main.py
    - `hero_ske.json`
    - `hero_tex.json`
    - `hero_tex.png`
+![demo](assets/hero_tex.png)
