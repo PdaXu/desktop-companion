@@ -95,3 +95,7 @@ pyinstaller --noconsole --onefile main.py
    - `hero_tex.json`
    - `hero_tex.png`
 ![demo](assets/hero_tex.png)
+© 2026 XuPandeng 版权所有
+角色设计及美术资源为作者原创，未经授权不得用于商业用途。
+代码部分遵循 MIT 协议，美术资源遵循 CC BY-NC 4.0 协议。
+使用请注明出处。
