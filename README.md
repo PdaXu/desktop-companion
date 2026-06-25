@@ -2,7 +2,7 @@
 
 一个基于 DragonBones 骨骼动画的 Windows 桌面宠物，支持 AI 对话。
 
-![demo](assets/hero_tex.png)
+![demo](media/page.png)
 
 ## 目录结构
 
@@ -52,6 +52,8 @@ python main.py
 | 滚轮 | 缩放角色大小 |
 | 长时间不操作 | 自动行走 → 提醒 → 睡眠 |
 
+![demo](media/game.png)
+![demo](media/luck.png)
 ## 动画列表
 
 | 动画名 | 触发时机 |
