@@ -2,7 +2,7 @@
 
 一个基于 DragonBones 骨骼动画的 Windows 桌面宠物，支持 AI 对话。
 
-![demo](media/page.png)
+![demo](media/page.jpg)
 
 ## 目录结构
 
